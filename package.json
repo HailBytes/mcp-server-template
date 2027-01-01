@@ -53,7 +53,7 @@
     "eslint": "~10.16",
     "jest": "~30.5",
     "ts-jest": "~29.4",
-    "typescript": "~5.4"
+    "typescript": "~7.1"
   },
   "engines": {
     "node": ">=20.0.0"
